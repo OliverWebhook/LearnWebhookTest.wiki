@@ -7,9 +7,6 @@ Gollum ist der Name des Ereignisses in GitHub, das immer dann ausgelöst wird, w
 **Testing Webhook    Test2**
 
 
-dkyurhacleuhcalknwu
-
-Kehren Sie zurück zur Hauptseite Ihres Repositorys.
 
 Wählen Sie die Registerkarte Einstellungen aus.
 
